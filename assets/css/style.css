@@ -2811,7 +2811,16 @@ html[dir="rtl"] .dash-top-bar__controls {
   z-index: 998;
 }
 
-@media (max-width: 768px) {
+.dash-sidebar-tools {
+  display: none;
+  margin: 0.75rem 0;
+}
+
+@media (max-width: 900px) {
+  .dash-sidebar-tools {
+    display: flex;
+  }
+
   .dash-hamburger-btn {
     display: inline-flex;
   }
